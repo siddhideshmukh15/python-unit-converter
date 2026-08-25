@@ -1,8 +1,8 @@
-# Unit Converter#
+# Unit Converter
 
 A simple **Python beginner project** that converts values between different units.
 
-## Features##
+## Features
 
 * Convert kilometers to meters
 * Convert meters to kilometers
@@ -12,7 +12,7 @@ A simple **Python beginner project** that converts values between different unit
 * Exit option
 * Beginner-friendly Python code
 
-## Technologies Used##
+## Technologies Used
 
 * Python 3
 * `if-elif-else`
@@ -20,7 +20,7 @@ A simple **Python beginner project** that converts values between different unit
 * `input()` and `print()`
 * Basic mathematical operations
 
-## How to Run##
+## How to Run
 
 1. Make sure Python is installed on your computer.
 2. Open the project folder in VS Code or PowerShell.
@@ -30,7 +30,7 @@ A simple **Python beginner project** that converts values between different unit
 python unit_converter.py
 ```
 
-## Example##
+## Example
 
 ```text
 === Unit Converter ===
@@ -46,7 +46,7 @@ Enter value: 5
 5 km = 5000 meters
 ```
 
-## Learning Outcomes##
+## Learning Outcomes
 
 Through this project, I practiced:
 
@@ -57,7 +57,7 @@ Through this project, I practiced:
 * Performing unit conversions
 * Handling program exit
 
-## Future Improvements##
+## Future Improvements
 
 * Add more unit conversions
 * Add weight conversion
